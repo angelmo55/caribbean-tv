@@ -1,0 +1,42 @@
+[
+  {
+    "module": "SaimoCatalog.java",
+    "same_as_lumaplay_after_brand_package_normalization": true
+  },
+  {
+    "module": "SaimoGuide.java",
+    "same_as_lumaplay_after_brand_package_normalization": true
+  },
+  {
+    "module": "MeuGuia.java",
+    "same_as_lumaplay_after_brand_package_normalization": true
+  },
+  {
+    "module": "StreamProbe.java",
+    "same_as_lumaplay_after_brand_package_normalization": true
+  },
+  {
+    "module": "PlaybackRoutes.java",
+    "same_as_lumaplay_after_brand_package_normalization": true
+  },
+  {
+    "module": "PlaybackSession.java",
+    "same_as_lumaplay_after_brand_package_normalization": true
+  },
+  {
+    "module": "VideoLayout.java",
+    "same_as_lumaplay_after_brand_package_normalization": true
+  },
+  {
+    "module": "VideoEnhancement.java",
+    "same_as_lumaplay_after_brand_package_normalization": true
+  },
+  {
+    "module": "HighlightRotation.java",
+    "same_as_lumaplay_after_brand_package_normalization": true
+  },
+  {
+    "module": "CategoryFocus.java",
+    "same_as_lumaplay_after_brand_package_normalization": true
+  }
+]

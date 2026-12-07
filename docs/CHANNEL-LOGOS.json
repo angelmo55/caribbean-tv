@@ -1,0 +1,1009 @@
+[
+  {
+    "url": "https://fonte.example.invalid/IWGyp65.jpeg",
+    "asset": "b6d5e128fb052e753b01fc1da830e0e78c20bf542e3b86e9164ec2a0f59243ef",
+    "bytes": 2665
+  },
+  {
+    "url": "https://fonte.example.invalid/logos/canais/max.png",
+    "error": "Published image unavailable"
+  },
+  {
+    "url": "https://fonte.example.invalid/logos/canais/bis.png",
+    "error": "Published image unavailable"
+  },
+  {
+    "url": "https://fonte.example.invalid/logos/canais/disneyplus.png",
+    "error": "Published image unavailable"
+  },
+  {
+    "url": "https://fonte.example.invalid/images/dazn.png",
+    "asset": "62bfd4094c636e1a6b463c74079bbafac3e63191d97c7c0e7722d26032ed30d4",
+    "bytes": 5720
+  },
+  {
+    "url": "https://fonte.example.invalid/images/disneyplus.png",
+    "asset": "b2d1fdfe37b469d4151000032a48f493c3c53e069df077a72636780814084050",
+    "bytes": 48572
+  },
+  {
+    "url": "https://fonte.example.invalid/images/nsports.png",
+    "asset": "d5afde192b94e0c21b6d671f483352a827862870b03ffe61cb689c8d1ed8450c",
+    "bytes": 19301
+  },
+  {
+    "url": "https://fonte.example.invalid/images/record.png",
+    "asset": "25bf32fe9e83005c4d8d1366ea8106c65d734b54e4694488447471c724a5488f",
+    "bytes": 40524
+  },
+  {
+    "url": "https://fonte.example.invalid/c/play/logo_canaluol_2024.svg",
+    "asset": "f6e0d9455652740d32427f2b262e8e120064bf902f272b8aa2acf257cd42de2d",
+    "bytes": 6157
+  },
+  {
+    "url": "https://fonte.example.invalid/46d92cf6-4807-45c6-9bfd-b38f80288c86/en/images/logo_full.png",
+    "asset": "b782761c2fa5c1955f75e93df9dbaa076c9cbd10ff2378fd9f7fe1960663db5d",
+    "bytes": 14841
+  },
+  {
+    "url": "https://fonte.example.invalid/images?q=tbn:ANd9GcQE7ADMIKcoWq4aOfpDE2I_NGVWNksEjU8Vwx8eRJKtrg&s=10",
+    "asset": "fc97cf5f65fcbf3e680f8ab1a5ee42df965a7326bc3e5fe2145182fd75f06354",
+    "bytes": 1673
+  },
+  {
+    "url": "https://fonte.example.invalid/images?q=tbn:ANd9GcQePfGzDJECvO-VuqtuMBeRvafW9lZRLeh3-Mj4BaMhKw&s=10",
+    "asset": "48fadf7a964b6ea4affd2289a24323d83e5802edcbeb02ac3332004e92fc5ecc",
+    "bytes": 15916
+  },
+  {
+    "url": "https://fonte.example.invalid/images?q=tbn:ANd9GcQvLNHpFs7a5h4xaYyjbk7Kp3EIHYRIdrKMMFyiTkVeeg&s=10",
+    "asset": "3bf179e863a2488f52195d84d8072de4286a04f8ecc41321b790f18a448fc0a6",
+    "bytes": 12036
+  },
+  {
+    "url": "https://fonte.example.invalid/images?q=tbn:ANd9GcRYNcM2WEol3BCV29O2ecQ4rbPC6pgSDwmIT7Q3ySajjHDA3oHRfh0ikOez&s=10",
+    "asset": "ed01f97f023fa91e236436932c977121485ae427983c073960e3fd351d86d4eb",
+    "bytes": 5280
+  },
+  {
+    "url": "https://fonte.example.invalid/images?q=tbn:ANd9GcRlvVNvA9xkaJssacSJ4G9lPoD_iR7NQoR30kArHG_OYg&s=10",
+    "asset": "339c1ca28a593c0a9008a1d2c94046ffa64c8f3ba25c7e3ee8c26b31a2555e64",
+    "bytes": 8155
+  },
+  {
+    "url": "https://fonte.example.invalid/images?q=tbn:ANd9GcRoXfowZl0BZdJ_NX8DB2teKYv7qj2596G1pLKFOoAYqA&s=10",
+    "asset": "8360d41b2bb7d4c78f928140e6c736f22cddaa76e4599b45ccf1de1f1213d9ae",
+    "bytes": 16596
+  },
+  {
+    "url": "https://fonte.example.invalid/images?q=tbn:ANd9GcS1UPbYPBw3D5eCwMYU_vWopUFh2WpngPheKCiUFnTqqg&s",
+    "asset": "a6c6cc5699f1d9c1a516c8b83c5e4369dd41644c7b695d5e5972bd6db8292f26",
+    "bytes": 2423
+  },
+  {
+    "url": "https://fonte.example.invalid/images?q=tbn:ANd9GcSMuP4saMnSox4R498b7Xi6sMtDB85VF_5LI45Qu44dCw&s=10",
+    "asset": "272a24ec89ecbc662a0b1a0c2f4577ce3bf2898ddb2793d8f8d8c71340553153",
+    "bytes": 8619
+  },
+  {
+    "url": "https://fonte.example.invalid/images?q=tbn:ANd9GcTgSpdXfXMnvjc83HGXzceyxQxaH7P3ZSaJXZBQdhW8GcsEjkS7MEPDdGU&s=10",
+    "asset": "453349ef8112b9a69fa47d674f530b05e4fca3d91d0babe3266222eef12b8f93",
+    "bytes": 6071
+  },
+  {
+    "url": "https://fonte.example.invalid/images?q=tbn:ANd9GcTu4e_H-hP6gY3105aLjFnUINb9DmKqOv2P5buensfy4g&s=10",
+    "asset": "abd1e1e5a927917ac5fcb049caaf5dd2e4934c3807eb3926846c747bdd9b0c9f",
+    "bytes": 14550
+  },
+  {
+    "url": "https://fonte.example.invalid/3rM8nL2.png",
+    "asset": "e981d0f880929b090aea91264845a0d4257a580891b511a2a4c2a1923b2ade6c",
+    "bytes": 503
+  },
+  {
+    "url": "https://fonte.example.invalid/DLIbUMx.png",
+    "asset": "52524ff192d208dd7b1746179f30b27df81aaff2cef523fe9e3f3eca696da0fb",
+    "bytes": 11213
+  },
+  {
+    "url": "https://fonte.example.invalid/FO4QTRf.jpeg",
+    "asset": "7fdf96be3a9d1b4a9f57ea9e0c3e679b32d0e7b9a0b2423a827c8a43f5f76a2e",
+    "bytes": 24887
+  },
+  {
+    "url": "https://fonte.example.invalid/GrjGwKM.png",
+    "asset": "edc9f2f3b30e01d8e1375f4b8fefc1256783fcf74a2aff6c400e946b04a8faf5",
+    "bytes": 22061
+  },
+  {
+    "url": "https://fonte.example.invalid/GuM4GnX.png",
+    "asset": "033d8aedc870e634f7b4970590e9c4de1d268b042f3bdaeb463edaf8e6963a85",
+    "bytes": 236316
+  },
+  {
+    "url": "https://fonte.example.invalid/Ikrj3lk.png",
+    "asset": "a10efd99c0ccf02bede7304b16948fae08399aa0243226f9f3d13f3ed5bb6690",
+    "bytes": 29040
+  },
+  {
+    "url": "https://fonte.example.invalid/IrYR7Kp.png",
+    "asset": "2d289179e320d7fd8749a2e31182a362c0c10eaf1ad34084d70d0453467b8f56",
+    "bytes": 123684
+  },
+  {
+    "url": "https://fonte.example.invalid/LgynEBC.png",
+    "asset": "d99b65ecbe722cf8d45f05b81b8890a925a8589c0ea398e43e7b5874e0d1c82a",
+    "bytes": 51271
+  },
+  {
+    "url": "https://fonte.example.invalid/OOB7nrS.png",
+    "asset": "bdbd5e8bc85e0a7be7142da65322fdee04f17b45334a5c73e5d7c37115343368",
+    "bytes": 69174
+  },
+  {
+    "url": "https://fonte.example.invalid/PZcTfqV.png",
+    "asset": "05e311d4d03a3790f3057cffbdfbb6c7d974c0fcbe58090ac9b1b2fc1fd14209",
+    "bytes": 503
+  },
+  {
+    "url": "https://fonte.example.invalid/R0aflu1.png",
+    "asset": "09273f32f6ed9c9f91a437c5cd853a05787e2145890317c23cc63296e3ec325e",
+    "bytes": 11172
+  },
+  {
+    "url": "https://fonte.example.invalid/SRX6EPY.png",
+    "asset": "f2757caa15b944d0a2f962caddf0c18d314a8f84c59410bc4035b8867ba99657",
+    "bytes": 74466
+  },
+  {
+    "url": "https://fonte.example.invalid/TXJKwzZ.png",
+    "asset": "d287137a6a6ed214026f2c94c3ac4965198c35d93b0056042d9e9eaa56e46dae",
+    "bytes": 313328
+  },
+  {
+    "url": "https://fonte.example.invalid/aKbHjFO.png",
+    "asset": "185ade9e026757b54fb4e237fa2c5bb675b0a9b2939d86893312daac1fcf3417",
+    "bytes": 8161
+  },
+  {
+    "url": "https://fonte.example.invalid/aiGQtzI.png",
+    "asset": "cc34ff46f54e4b529d96f689e38d693bf78a314f2e2c8b6a25fbd5054bc50768",
+    "bytes": 8924
+  },
+  {
+    "url": "https://fonte.example.invalid/c6uFj7A.png",
+    "asset": "650bd3dcb741db831916798e3a22f0e25664649e71df6bd95b7f42e6727c8728",
+    "bytes": 503
+  },
+  {
+    "url": "https://fonte.example.invalid/eHw2M6p.png",
+    "asset": "618aa6e88a4b345c7efe195e54c6727d4186d6cb50b9f583a8f34d93921595b8",
+    "bytes": 503
+  },
+  {
+    "url": "https://fonte.example.invalid/jML1u4O.png",
+    "asset": "66a88f1b1dbaad6625b0f2f5ef69554ba5f70ed28c8b3d3143706a748de1eeea",
+    "bytes": 17324
+  },
+  {
+    "url": "https://fonte.example.invalid/pVM5MhS.png",
+    "asset": "83e9f7d9c5225f03f96c1c2ef7185f50606a6648fda48141d31cb7c98af36159",
+    "bytes": 7678
+  },
+  {
+    "url": "https://fonte.example.invalid/pyOjdZs.png",
+    "asset": "610715c3c9f5069dc7d5a653fccaa36c7334a0d953e71ac7bc9ae1d345156f8c",
+    "bytes": 2848
+  },
+  {
+    "url": "https://fonte.example.invalid/rHPY0Yv.png",
+    "asset": "4c7ce6351c176cc79b54cb3dbd709913d700aa120151f536bf73cdd679a5b297",
+    "bytes": 17057
+  },
+  {
+    "url": "https://fonte.example.invalid/vstHOYx.png",
+    "asset": "653066c9d3ca999c31e9d0f06199cfc15d83f8e012fe756edcd55364d76f6c3b",
+    "bytes": 61548
+  },
+  {
+    "url": "https://fonte.example.invalid/yxjPno5.png",
+    "asset": "890cb651e0ed47df3c3fdba1e72b261de33fab7f5e92af3138fd56e1d399c399",
+    "bytes": 37236
+  },
+  {
+    "url": "https://fonte.example.invalid/vi/faYHxPA11R0/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLBGTWirpODAQcqc5AmbOlEzdY9PeQ",
+    "asset": "5486d5ecaf71e567a37d028af67bdca060017b3bc812593b7af93c220fd560ec",
+    "bytes": 18151
+  },
+  {
+    "url": "https://fonte.example.invalid/channels/6077045b6031bd00078de127/colorLogoPNG_1785430539950.png",
+    "asset": "e459ea94cbc4942c514e5de18ad2a068bd602af9aa448e90ab5be4c4e4e63ba7",
+    "bytes": 7895
+  },
+  {
+    "url": "https://fonte.example.invalid/channels/62c5d32e2c48f9000715b6e9/colorLogoPNG.png",
+    "asset": "894589a2039b04ad06ab81edbdd4806816f6a160fc02cca28cdf2d1e23924950",
+    "bytes": 7579
+  },
+  {
+    "url": "https://fonte.example.invalid/24h.png",
+    "asset": "17d90de1b2fae0b62f3c7eb9482a8a2daca969513fedf3b984a02deb491a1be7",
+    "bytes": 24550
+  },
+  {
+    "url": "https://fonte.example.invalid/adultswim.png",
+    "asset": "a95b3fd1847263b0a7a6ca2aee8f060744e53512c7c9e6a8545edb1a7c0fc1d4",
+    "bytes": 5418
+  },
+  {
+    "url": "https://fonte.example.invalid/ae.png",
+    "asset": "a3c983ae403ffa4b2887b047ab70d99a46649f50a18c1baaca4d90cfeab67e69",
+    "bytes": 4868
+  },
+  {
+    "url": "https://fonte.example.invalid/afazenda2.png",
+    "asset": "72dd6926a84af05feb00a3f67b7b0b6449b41d756fa60ccdeb80314411904191",
+    "bytes": 181590
+  },
+  {
+    "url": "https://fonte.example.invalid/amc.png",
+    "asset": "ec489b0d7168451db385c9423685a7539be2c9ef4d8b776cbe4f336f11daa8af",
+    "bytes": 4930
+  },
+  {
+    "url": "https://fonte.example.invalid/animalplanet.png",
+    "asset": "2a95a6e41389b0a54cd9b614868d019d08c35626d376b335850001a4fede8872",
+    "bytes": 6608
+  },
+  {
+    "url": "https://fonte.example.invalid/axn.png",
+    "asset": "819511a05e6260d90e9fc728040fac4f3f91e76630bd1d6c2db5207e6c275cee",
+    "bytes": 1813
+  },
+  {
+    "url": "https://fonte.example.invalid/band.png",
+    "asset": "5ff6a516f7794dcc24284598463f68428ddb9801e003e4b55dcf3f28d3908b00",
+    "bytes": 9370
+  },
+  {
+    "url": "https://fonte.example.invalid/bandnews.png",
+    "asset": "c17e2f4df6d8a9a69e27a6424491ab8e3a71b2f62a6118b09995db54cc9f76a0",
+    "bytes": 9444
+  },
+  {
+    "url": "https://fonte.example.invalid/bandsports.png",
+    "asset": "b62d7d7f16f64c2d8cfc1a60b36778a148e996b76e074d0a15e24bc875c5c7f1",
+    "bytes": 10126
+  },
+  {
+    "url": "https://fonte.example.invalid/cancaonova.png",
+    "asset": "aeeebfa2e823bd150c0de3d383d69d87b399840c76829c9f24720ab7fe77bd43",
+    "bytes": 12484
+  },
+  {
+    "url": "https://fonte.example.invalid/cartoonito.png",
+    "asset": "318aeacfe83ef286dc604606cd916f31d98c27e7fe87ddcecb9f15623ff7039d",
+    "bytes": 4849
+  },
+  {
+    "url": "https://fonte.example.invalid/cartoonnetwork.png",
+    "asset": "571405fa3beccfa5f4488c1351914c91bc3171b4db3b286c965102aba8ae68f6",
+    "bytes": 7994
+  },
+  {
+    "url": "https://fonte.example.invalid/cazetv.png",
+    "asset": "31c16c0f05e1d12ea150d4aa4ccea45678b5d9687f051be86ff5e470f6d7ad8a",
+    "bytes": 28628
+  },
+  {
+    "url": "https://fonte.example.invalid/cinemax.png",
+    "asset": "9b289da6a0550e17aa0ff2ecd4569ea3dcb6964e48efb22450444816089f67ae",
+    "bytes": 7285
+  },
+  {
+    "url": "https://fonte.example.invalid/cnnbrasil.png",
+    "asset": "38d657b86f2ef7bdc525a1574eaf36973514b31bbfd857d83da4f41482317b4f",
+    "bytes": 7944
+  },
+  {
+    "url": "https://fonte.example.invalid/combate.png",
+    "asset": "ab55f1cc37e200a798a8ddbf2efc167fe652799a26ede817b42fe89c3ffb1c96",
+    "bytes": 4592
+  },
+  {
+    "url": "https://fonte.example.invalid/cultura.png",
+    "asset": "f6bca0bd553b848d0cbfebcde7547525419e7b1d80facb15ae16122be5dc5286",
+    "bytes": 17863
+  },
+  {
+    "url": "https://fonte.example.invalid/curta.png",
+    "asset": "50ab3458911c1ff2d18051caad60d429d4851bb3ac4f3a37a74e9fcfd8f863a7",
+    "bytes": 4316
+  },
+  {
+    "url": "https://fonte.example.invalid/discoverychannel.png",
+    "asset": "209d90ff9f0d7a15a2c556b4c29dfed2cbc3c19ecc021569d9f9f384d1fde948",
+    "bytes": 15202
+  },
+  {
+    "url": "https://fonte.example.invalid/discoveryhh.png",
+    "asset": "9e664971ecfa0e516bb5535b3f56f3da8dae457024b4b45396d8ed2e43570302",
+    "bytes": 5013
+  },
+  {
+    "url": "https://fonte.example.invalid/discoverykids.png",
+    "asset": "06ec31497ab213af3020e9f6686a69e7663f31e4971698c40c14fde5feb9eb58",
+    "bytes": 8907
+  },
+  {
+    "url": "https://fonte.example.invalid/discoveryscience.png",
+    "asset": "7863a55e96d3e3f2894e38e06470ce643a570927a32c5f0b108185cae3c728f3",
+    "bytes": 7842
+  },
+  {
+    "url": "https://fonte.example.invalid/discoverytheater.png",
+    "asset": "535e189deb14423fb3c3aff9e8e816402dac03b15cfbd0fddee12c74512d4b77",
+    "bytes": 5114
+  },
+  {
+    "url": "https://fonte.example.invalid/discoveryturbo.png",
+    "asset": "983e1d2117a3071ec6f652b20a6e06f9e577c6c21a314c11671bed3886413300",
+    "bytes": 2581
+  },
+  {
+    "url": "https://fonte.example.invalid/discoveryworld.png",
+    "asset": "733adf6a7f0aa7132093039fa9ec2f4d7eed79d016ac30daffa303d3bef00205",
+    "bytes": 7369
+  },
+  {
+    "url": "https://fonte.example.invalid/espn.png",
+    "asset": "0dba32eb279dbe11df2b40e9f91ee86ea8d8becfbab62299a7232fd4e7e895ec",
+    "bytes": 3762
+  },
+  {
+    "url": "https://fonte.example.invalid/espn2.png",
+    "asset": "1cf29eb2d3ae0010cb593c5b9f0a6df968ae6433a1a3973b51ab6ea5ac27b3ed",
+    "bytes": 3585
+  },
+  {
+    "url": "https://fonte.example.invalid/espn3.png",
+    "asset": "85923b7d06ff62601b5f3c44aba4b8ba2d72f5e355c8b99536b97b8bbd0748f4",
+    "bytes": 4023
+  },
+  {
+    "url": "https://fonte.example.invalid/espn4.png",
+    "asset": "855f9783d0c4e8c5cd23ac739ba57c4c866278b9008108e23be6317f95410ade",
+    "bytes": 3482
+  },
+  {
+    "url": "https://fonte.example.invalid/espn5.png",
+    "asset": "502442749862398e226d8167c07f5906e6172ce52d3fe02804b2dff1a139e4d7",
+    "bytes": 4873
+  },
+  {
+    "url": "https://fonte.example.invalid/espn6.png",
+    "asset": "8b7b493ec192d118101ac79b978670d6f7656219322a3570d1da91ec4d5129ac",
+    "bytes": 4257
+  },
+  {
+    "url": "https://fonte.example.invalid/foodnetwork.png",
+    "asset": "7a440b66afb7a65f659e7a8bab62b10e8f532357fbe58a7b61e7deb40ebfafc7",
+    "bytes": 11293
+  },
+  {
+    "url": "https://fonte.example.invalid/globonews.png",
+    "asset": "2ce41d909649ae9f43d390f3dc7ce181adde7604e5ce73e980404a1dd6b1ffa4",
+    "bytes": 5758
+  },
+  {
+    "url": "https://fonte.example.invalid/globonovelas.prev.png",
+    "asset": "ced2c34d26478861b2cbe679108e9f8c3346d4ded882e27ab1d8a5b1f485bd70",
+    "bytes": 41298
+  },
+  {
+    "url": "https://fonte.example.invalid/globorj.png",
+    "asset": "42bacf6fb38ce0b93080dfd0a8042f024db4ab7457b1dd7def37cba15540eb8e",
+    "bytes": 7943
+  },
+  {
+    "url": "https://fonte.example.invalid/globosp.png",
+    "asset": "e1351acc0b5ba79647a29b9f9eb6ccf8b625b073b1f81750186adad2dba302a2",
+    "bytes": 7943
+  },
+  {
+    "url": "https://fonte.example.invalid/gloob.png",
+    "asset": "37fa308273e032ae9a95cebd768513151a3dc8be885cf6883da51bb2b84ec97b",
+    "bytes": 6728
+  },
+  {
+    "url": "https://fonte.example.invalid/gnt.png",
+    "asset": "b2dfb81b6a184cc07d0a2036ad327feff3baba3359635494bffe7568d54c7f66",
+    "bytes": 4182
+  },
+  {
+    "url": "https://fonte.example.invalid/hbo.png",
+    "asset": "947d99bfe6676494ac70aba2c44ca9419313b62e6cf50275f84d4b41bd3d5520",
+    "bytes": 4789
+  },
+  {
+    "url": "https://fonte.example.invalid/hbo2.png",
+    "asset": "3b88448062821b19a2bf1c1a2876a7a576bc2f4a6e67dd1e931ca5d6a0846ede",
+    "bytes": 5290
+  },
+  {
+    "url": "https://fonte.example.invalid/hbofamily.png",
+    "asset": "3b6d2ec98652c22c6f783ac1363d2fbdef40967098fe9609b3d5b7c0882b2b27",
+    "bytes": 9695
+  },
+  {
+    "url": "https://fonte.example.invalid/hbomundi.png",
+    "asset": "65e7fd5fbecb48cb182a8c1e69d00b6e24567ad11d196e677e0a65c27c765294",
+    "bytes": 1174
+  },
+  {
+    "url": "https://fonte.example.invalid/hboplus.png",
+    "asset": "0f950f1997c0fba83471f88b6de8694c16fba92734000094f3dbee8daf9f6754",
+    "bytes": 7245
+  },
+  {
+    "url": "https://fonte.example.invalid/hbopop.png",
+    "asset": "ecf81e220b6401f8cc72d45bbf4d0b12965fabe91b0834d68287382616621136",
+    "bytes": 1240
+  },
+  {
+    "url": "https://fonte.example.invalid/hgtv.png",
+    "asset": "3d12c40aad1f6d17a736434f94dd62b7b8b6bd81efb16c340f9d2fb31784e47b",
+    "bytes": 3804
+  },
+  {
+    "url": "https://fonte.example.invalid/history.png",
+    "asset": "563f3b2c6d1a2852dd6f45ae722b43be51507b840f52894baa0f58e3871fe163",
+    "bytes": 23123
+  },
+  {
+    "url": "https://fonte.example.invalid/history2.png",
+    "asset": "25ab143a639a3c995b9e7542bb0bff0123270b7a38e8448b0f02a560cb6f0b1e",
+    "bytes": 23123
+  },
+  {
+    "url": "https://fonte.example.invalid/max.png",
+    "asset": "00f998fd8b1cb3775bbef2b57fa6ce87274009163c4f00dc558e0f5f577db965",
+    "bytes": 17342
+  },
+  {
+    "url": "https://fonte.example.invalid/megapix.png",
+    "asset": "e8951971ae8b92a3c904d04176ca816795133692dcde9cae7529b46eda31a73e",
+    "bytes": 9854
+  },
+  {
+    "url": "https://fonte.example.invalid/mtv.png",
+    "asset": "9744323d818b025f19e30821981d3273a0e5ab1ef5f82b6b82e3c2221782052d",
+    "bytes": 5979
+  },
+  {
+    "url": "https://fonte.example.invalid/multishow.png",
+    "asset": "f6933d7cce32057aae10946a11c759077e80597abd6129f0a885c83a7b1002a8",
+    "bytes": 5773
+  },
+  {
+    "url": "https://fonte.example.invalid/nickelodeon.png",
+    "asset": "e8639355ad57115aa4b4a09013782c66d37e35b5ce8be56d61b97c2284948726",
+    "bytes": 4962
+  },
+  {
+    "url": "https://fonte.example.invalid/off.png",
+    "asset": "58c8b3c406608efe98a91d2818e454479017a29be654502e0c011ab736262307",
+    "bytes": 8267
+  },
+  {
+    "url": "https://fonte.example.invalid/paramountplus.png",
+    "asset": "c40941c01fe0f9d97c82cea3db3b260370b71322715158301e899edef77a9faa",
+    "bytes": 7519
+  },
+  {
+    "url": "https://fonte.example.invalid/premiere.png",
+    "asset": "67325614fb1faf728972ef9d959a26c4cd54da59ede8a7cb63b09700f9c86248",
+    "bytes": 2328
+  },
+  {
+    "url": "https://fonte.example.invalid/pt_abola.png",
+    "asset": "9752e58f756f28fba5e26090feb75ac86e29c2c5a7a863780b336c9f39754bf9",
+    "bytes": 8443
+  },
+  {
+    "url": "https://fonte.example.invalid/pt_benficatv.prev.png",
+    "asset": "524852c359a5f2cbd26f9fa0d91691a760eab8c938282a5fc3a22341ea30fa41",
+    "bytes": 52108
+  },
+  {
+    "url": "https://fonte.example.invalid/pt_canal11.prev.png",
+    "asset": "b3067c8647aa6429580192f2f752dce6e3c65da70d0291f39a3f37804b0cc16d",
+    "bytes": 127323
+  },
+  {
+    "url": "https://fonte.example.invalid/pt_eleven1.prev.png",
+    "asset": "920aa3e4858be545c0ded76b6d268b00acd938a4aae360b5be118702f05113b5",
+    "bytes": 65342
+  },
+  {
+    "url": "https://fonte.example.invalid/pt_eleven2.prev.png",
+    "asset": "7d3aaec52d11da6a12d24160b726599ea21361684b6ac51727cdb2f7f950280c",
+    "bytes": 68386
+  },
+  {
+    "url": "https://fonte.example.invalid/pt_eleven3.prev.png",
+    "asset": "f949868ae96575139bfc5751367af03f1cdf507e804f5f1c00dd1fd1c46e9ef3",
+    "bytes": 52225
+  },
+  {
+    "url": "https://fonte.example.invalid/record.png",
+    "asset": "f3ba3ae34b8793644286f842076a4a5e4dcacecb4e73f6c0a83a2cb175ae230d",
+    "bytes": 6189
+  },
+  {
+    "url": "https://fonte.example.invalid/redevida.png",
+    "asset": "cc1ea5fbfcd0ae7330e75bcfa324fb3862dbdfae462aa11544fcdd0aab1dc843",
+    "bytes": 12833
+  },
+  {
+    "url": "https://fonte.example.invalid/sbt.png",
+    "asset": "e8a4c31c4d423c56c666040e6b3de76e084278133174ebb626cbdd242f7ca3e7",
+    "bytes": 8534
+  },
+  {
+    "url": "https://fonte.example.invalid/sonychannel.png",
+    "asset": "c3eac24bf8daaf23b658ef29171b878bea8931d8606b09da6da0152c97cc3fd5",
+    "bytes": 8218
+  },
+  {
+    "url": "https://fonte.example.invalid/space.png",
+    "asset": "8125ab3dc10d9102bd3627cfbc07859dee762cfd11783f8d515e61881374fff4",
+    "bytes": 5531
+  },
+  {
+    "url": "https://fonte.example.invalid/sportv.png",
+    "asset": "7142c1f73e7d508aaa400e47b5e2ca2ee48e2eaf10416a6a4e7f89669cef324b",
+    "bytes": 7009
+  },
+  {
+    "url": "https://fonte.example.invalid/sportv2.png",
+    "asset": "cb8250793fd56698e8b7c0ee34c5284cfa43ddbd81682f90a8969877c33f7b74",
+    "bytes": 6877
+  },
+  {
+    "url": "https://fonte.example.invalid/sportv3.png",
+    "asset": "2f586b7df4804199e1f1389e419707363fab7687ecc72ed44857668951a661d9",
+    "bytes": 6826
+  },
+  {
+    "url": "https://fonte.example.invalid/sportynet.png",
+    "asset": "8c8f2557f7787f1a4b12622ef991a0634add63e2a4ee386f62ba91f43f2701cc",
+    "bytes": 14409
+  },
+  {
+    "url": "https://fonte.example.invalid/studiouniversal.png",
+    "asset": "7ae2a549405498acdf3ae815f69787891395855f037b870de4803ea9b14f60f1",
+    "bytes": 12589
+  },
+  {
+    "url": "https://fonte.example.invalid/tcm.png",
+    "asset": "9d28e50e0535b75bfccd1a1900eface87051d7f22735a83577ce56df67a8768b",
+    "bytes": 6754
+  },
+  {
+    "url": "https://fonte.example.invalid/telecineaction.png",
+    "asset": "fdda8111092eae8f14dc89832bceacb973198c129cd4497970ef807e51d19590",
+    "bytes": 8992
+  },
+  {
+    "url": "https://fonte.example.invalid/telecinecult.png",
+    "asset": "e69026a106f32931c06f76c141a1143bf9cbdbf0aabac1ff8540227669cb24a3",
+    "bytes": 7515
+  },
+  {
+    "url": "https://fonte.example.invalid/telecinefun.png",
+    "asset": "3bea04b527a4d9474570edc4e702a45fe4a935d00226d47b46d78a5f8b0e3ae3",
+    "bytes": 6398
+  },
+  {
+    "url": "https://fonte.example.invalid/telecinepipoca.png",
+    "asset": "80167fe65bd684ec57445052100d1432a2c9f907b197a7dec8a88b790ad97d6e",
+    "bytes": 8771
+  },
+  {
+    "url": "https://fonte.example.invalid/telecinepremium.png",
+    "asset": "e99d01d624980c5d2c8b47b0ed84a72bb4e6011c342184faa586181f898fac80",
+    "bytes": 8642
+  },
+  {
+    "url": "https://fonte.example.invalid/telecinetouch.png",
+    "asset": "d47706e4612f1c0b2c9a34cfc128f48ed2a8fa47a883c05046b3235a27690eff",
+    "bytes": 7285
+  },
+  {
+    "url": "https://fonte.example.invalid/tlc.png",
+    "asset": "d6abab391cb1b9f7ce7105631972b66bdd45f6409ed9a9e72f1db081ba10c677",
+    "bytes": 3620
+  },
+  {
+    "url": "https://fonte.example.invalid/tnt.png",
+    "asset": "2c427a4dd0831df42df811ea411afc4b6465c9c6bc1269ad5d58e1d545162d89",
+    "bytes": 5292
+  },
+  {
+    "url": "https://fonte.example.invalid/tntnovelas.png",
+    "asset": "aa5a0b93b3e386bd75893b8022260bca9c1c63fb4846868e03519734559fb27a",
+    "bytes": 6591
+  },
+  {
+    "url": "https://fonte.example.invalid/tntseries.png",
+    "asset": "4be4567f6602053e8dfa4933d5beb220d5a7881ed28d935569d46f43495b3087",
+    "bytes": 23189
+  },
+  {
+    "url": "https://fonte.example.invalid/tvpaieterno.png",
+    "asset": "55eb533f1e35bad05c75427ae9d321c2d09d819f6703fd1ef280aa07e66d68d6",
+    "bytes": 17214
+  },
+  {
+    "url": "https://fonte.example.invalid/ufcfightpass.png",
+    "asset": "d513bdb3fc3ceda5462e472080ae0bddb767f588ce86067a226f7e50bdf1eec7",
+    "bytes": 8600
+  },
+  {
+    "url": "https://fonte.example.invalid/universaltv.png",
+    "asset": "3adfbfb0e60acbf83d3d2fd02f6b7991e889351f66be6f683e1d0107681cf6b1",
+    "bytes": 6864
+  },
+  {
+    "url": "https://fonte.example.invalid/warnerchannel.png",
+    "asset": "3d95b6ea91caa491712afe124b8ff546368966c583dfdd765f08663d371b1e44",
+    "bytes": 14139
+  },
+  {
+    "url": "https://fonte.example.invalid/xsports.png",
+    "asset": "6005ef277bb7fd35a0c15dad9d6d21d047ef14a27168af517f41c1b3f9e9e4dd",
+    "bytes": 16685
+  },
+  {
+    "url": "https://fonte.example.invalid/GLOBINHO.png",
+    "error": "Published image unavailable"
+  },
+  {
+    "url": "https://fonte.example.invalid/TV_RA_TIM_BUM.png",
+    "error": "Published image unavailable"
+  },
+  {
+    "url": "https://fonte.example.invalid/projects/404/69087893659951.Y3JvcCw5ODEsNzY4LDE5Niww.jpg",
+    "asset": "87fe7ca4f7324a2d55863f7435a1e5c9e81a4d6c197516c6140d57ea35ab2276",
+    "bytes": 33337
+  },
+  {
+    "url": "https://fonte.example.invalid/channels/inverse/arte1.png",
+    "asset": "4c5c38a0ab9c1281ef2982caf2e4c056b4441bb0e82c93acaaac4a4bfe68eba9",
+    "bytes": 1553
+  },
+  {
+    "url": "https://fonte.example.invalid/channels/inverse/band.png",
+    "asset": "aa6a96fb5a973405737589acfb0a68b7aa7d6584dabfef7882c004d83e812cc6",
+    "bytes": 2252
+  },
+  {
+    "url": "https://fonte.example.invalid/channels/inverse/cnn-brasil-money.png",
+    "asset": "ee74d7d2bf59fe13faa4467b24f19aac3011781759414cb96ceb5b06f8546482",
+    "bytes": 1874
+  },
+  {
+    "url": "https://fonte.example.invalid/channels/inverse/e!.png",
+    "asset": "c849d7a75fa01b1b87cf626968349a076ec7aba2312f71b9ea49527c7c5569c9",
+    "bytes": 2710
+  },
+  {
+    "url": "https://fonte.example.invalid/channels/inverse/fifa-plus.png",
+    "error": "Published image unavailable"
+  },
+  {
+    "url": "https://fonte.example.invalid/channels/inverse/fish-tv.png",
+    "asset": "0f2a15d09c82274a7738e0e27d51200ffe5ddbe976eaeb15300cc6131ce80047",
+    "bytes": 1635
+  },
+  {
+    "url": "https://fonte.example.invalid/channels/inverse/ge-tv.png",
+    "asset": "2f8397dfb5ec8d7a441c67128e82d332cfa3e0207d7bed0287aec3a8664ecb44",
+    "bytes": 3610
+  },
+  {
+    "url": "https://fonte.example.invalid/channels/inverse/hbo-signature.png",
+    "asset": "9b6cfc90b54c663caceb83df5e68e713a830754ea615244863b706c20ad3dc29",
+    "bytes": 3012
+  },
+  {
+    "url": "https://fonte.example.invalid/channels/inverse/hbo-xtreme.png",
+    "asset": "6ad9b97d6ec4701d52d5361aed265d7bb259ce9eafe4c4946d0ec97b6cb9b90f",
+    "bytes": 3027
+  },
+  {
+    "url": "https://fonte.example.invalid/channels/inverse/investigacao-discovery.png",
+    "asset": "1c1c0d569bec4ff6d91c69856d30dcfa195ba8f1093f7042f3f67a0e0e3982b8",
+    "bytes": 1801
+  },
+  {
+    "url": "https://fonte.example.invalid/channels/inverse/premiere.png",
+    "asset": "0b6aceba265269956995f8fb28d5c3790475b067850547e6516b7e1b35c5b8f2",
+    "bytes": 1438
+  },
+  {
+    "url": "https://fonte.example.invalid/channels/inverse/record-tv.png",
+    "asset": "348870f1d04241f04f35ebdc00cc4ab087eaaa68564426b0f6b8261820062224",
+    "bytes": 4764
+  },
+  {
+    "url": "https://fonte.example.invalid/channels/inverse/recordnews.png",
+    "asset": "c92a254b94fadfeb2217fb18dec685e402cfa87dc02c2bb0051d108514c86472",
+    "bytes": 1807
+  },
+  {
+    "url": "https://fonte.example.invalid/channels/inverse/sabor-e-arte.png",
+    "asset": "9b41f237188bcde9df1285e6a80525281ebf04c7db8f5985f061ec6066bc4452",
+    "bytes": 1840
+  },
+  {
+    "url": "https://fonte.example.invalid/channels/inverse/sbt-news.png",
+    "asset": "edd7cce5d49bae7fe84f81efb4e9b7f5fee666565aea1e99d526c29e3fa0ea85",
+    "bytes": 2100
+  },
+  {
+    "url": "https://fonte.example.invalid/channels/inverse/sbt.png",
+    "asset": "ccc4e81cff9137322a757f4c6f6e8188e5a1a7ab56d83d5a58e5fb31b856369f",
+    "bytes": 2924
+  },
+  {
+    "url": "https://fonte.example.invalid/channels/inverse/sony-movies.png",
+    "error": "Published image unavailable"
+  },
+  {
+    "url": "https://fonte.example.invalid/channels/inverse/tooncast.png",
+    "asset": "fa42e3f9da845ee91dbcb52f57405dde1f97d39ca51f44134b4d0ffb999f5a69",
+    "bytes": 2579
+  },
+  {
+    "url": "https://fonte.example.invalid/channels/inverse/trace-brazuca.png",
+    "asset": "ce4da742246fc3ae2606add8f10301146643174a07264bfc6a2942f15d0c8bc9",
+    "bytes": 3325
+  },
+  {
+    "url": "https://fonte.example.invalid/channels/inverse/tv-aparecida.png",
+    "asset": "0e14a5ef3f44a34a143758f92460ae4a451ab2c7b49d903d44aea0062ca6e3b6",
+    "bytes": 5754
+  },
+  {
+    "url": "https://fonte.example.invalid/channels/inverse/tv-brasil.png",
+    "asset": "bff84a997ac6a5a2642895f5c8b5c14803d073d4bf93b508f06a520bb99e49fe",
+    "bytes": 1704
+  },
+  {
+    "url": "https://fonte.example.invalid/channels/inverse/tv-gazeta.png",
+    "asset": "7a979ccf7cfb0a0e56ed608c72edcb6bfea7b9f8f875cdf47c64bac012c975db",
+    "bytes": 2514
+  },
+  {
+    "url": "https://fonte.example.invalid/channels/inverse/tv-justica.png",
+    "asset": "196b8dc17d473b8c62530ab6b805d3837d33da7f3ebcc5ad1300114edadd25f8",
+    "bytes": 3223
+  },
+  {
+    "url": "https://fonte.example.invalid/channels/inverse/usa.png",
+    "asset": "e18855013fa35d0debb43d19f3906df2e7ffb668ce0bb6c5a4ff604a69bdb1e9",
+    "bytes": 1563
+  },
+  {
+    "url": "https://fonte.example.invalid/channels/inverse/woohoo.png",
+    "asset": "9c8dbda23594b15d818d72dcb56f5a7d809daa6f91f20b82f06fc50f4cbbcccd",
+    "bytes": 1821
+  },
+  {
+    "url": "https://fonte.example.invalid/uploads/0063c23a2df4cbd75777488210160cec.webp",
+    "asset": "eeb8ac1864949fee818f5e0c5e796a88134ae3afdeed8d8e6797a39d87cc9535",
+    "bytes": 75546
+  },
+  {
+    "url": "https://fonte.example.invalid/uploads/12b581d73b7c96f4e77ca714f542f17e.webp",
+    "asset": "2156f3bdf4ad7aad0b9264b73f5f1810b44e9068cec322e6cf2a31b8f241ebbe",
+    "bytes": 82528
+  },
+  {
+    "url": "https://fonte.example.invalid/uploads/278c768e0d9796b73616396c24c2947d.webp",
+    "asset": "7c92d8f33b759a08251d15cda21d0bfbc6bb0bb5b26013ee1a02bb6a3912bd09",
+    "bytes": 60630
+  },
+  {
+    "url": "https://fonte.example.invalid/uploads/421e43b833609899033a0b898811838f.webp",
+    "asset": "89fe8ff049c3dd8ff30927df1836923874afa475ac6c54f4f55c07b20fbb6c97",
+    "bytes": 31796
+  },
+  {
+    "url": "https://fonte.example.invalid/uploads/43ce22a9cc0d656860390cbd95359716.webp",
+    "asset": "ac7148f63b1cd5bcf820c285530075244d8be20417e425452a9737d4e888fe80",
+    "bytes": 58392
+  },
+  {
+    "url": "https://fonte.example.invalid/uploads/91110179e89709245e975c7adb92646a.webp",
+    "asset": "ab9a72931802b490c1c0b0bcf2e44b85e8f8bb7b364202dc37e216d0f454ab85",
+    "bytes": 48130
+  },
+  {
+    "url": "https://fonte.example.invalid/uploads/a8451d7838534dd7bd912cdb8c921f6c.webp",
+    "asset": "b560ea4f15b7b21738c3d7ba8d283ee9cc9bf2d35e2fcc167cb7e1723ed3ffbe",
+    "bytes": 74352
+  },
+  {
+    "url": "https://fonte.example.invalid/uploads/f788c5e79fc25b9c4f39620035fb839a.webp",
+    "asset": "14e0006011d51d138b6cbb73ab96e46b8dda45aaf3d185a663c3145077d6f79c",
+    "bytes": 78456
+  },
+  {
+    "url": "https://fonte.example.invalid/wp-content/uploads/2025/11/IMG-20250909-WA0000.jpg",
+    "asset": "8c06d5f060cc2aabcfd9a0e5d3e1b16c368365c77fdc8f1f081fd4539b160af2",
+    "bytes": 41401
+  },
+  {
+    "url": "https://fonte.example.invalid/epg-logos/2026-10-20-v2/amazon-prime-video-2.png",
+    "asset": "02402583d388739cd8a7ab5bc94fee9fb97bcf820b2ef1d245616f9d21e544e0",
+    "bytes": 11392
+  },
+  {
+    "url": "https://fonte.example.invalid/epg-logos/2026-10-20-v2/amazon-prime-video-3.png",
+    "asset": "a3e2ff3a9a6609de90b585814b8c627248830a96c8cc2f6e12c41d383566f4e8",
+    "bytes": 13098
+  },
+  {
+    "url": "https://fonte.example.invalid/epg-logos/2026-10-20-v2/amazon-prime-video-4.png",
+    "asset": "81dd871923b87a000649cefc1c12cdaea0ab1d8a9c1caecd50d98672f77c7e43",
+    "bytes": 12588
+  },
+  {
+    "url": "https://fonte.example.invalid/epg-logos/2026-10-20-v2/amazon-prime-video.png",
+    "asset": "762484dbf6750e6468856f9efd93818ab22754f3021dd0cffe50b4461e36a296",
+    "bytes": 11392
+  },
+  {
+    "url": "https://fonte.example.invalid/epg-logos/2026-10-20-v2/canal-goat.png",
+    "asset": "fc317f1f86348227c2633cabdb76edd4579c08338393762c82d9bf811efd2d7d",
+    "bytes": 17855
+  },
+  {
+    "url": "https://fonte.example.invalid/tv-logo/tv-logos/main/countries/brazil/canal-rural-br.png",
+    "asset": "1e47de781326ecd0a169b2bb21648a8c30b03765060579713ba2caf58783a85e",
+    "bytes": 51859
+  },
+  {
+    "url": "https://fonte.example.invalid/tv-logo/tv-logos/main/countries/brazil/novo-tempo-br.png",
+    "asset": "3c3511e4dbfedad9847e038cfb61e9c68a0718b61ac18742cef1d1cf28514815",
+    "bytes": 37127
+  },
+  {
+    "url": "https://fonte.example.invalid/tv-logo/tv-logos/main/countries/brazil/rede-gospel-br.png",
+    "asset": "d063a33724337a9df021e346af9912440356897222c8d5f3d94252cc518b774f",
+    "bytes": 180971
+  },
+  {
+    "url": "https://fonte.example.invalid/tv-logo/tv-logos/main/countries/brazil/rit-br.png",
+    "asset": "e9c11a34b8e7b538f6655a65ef67d03e77cea66fd3dd7cd90703f755a2544955",
+    "bytes": 49497
+  },
+  {
+    "url": "https://fonte.example.invalid/tv-logo/tv-logos/main/countries/brazil/tv-senado-br.png",
+    "asset": "0be8d109395fd1d101c11f7744e3814f4280c31f6912e4cdde1e49ef42d847f4",
+    "bytes": 12899
+  },
+  {
+    "url": "https://fonte.example.invalid/channel/fiUIa3E6ZmxBMqxMjafkkZKkqzoZX83NOgeEZ9BR.png",
+    "asset": "b5eff74caf0d15cf58016de2ed8fd84813b2433edfbfdbaf77a9f6465ff3aa66",
+    "bytes": 3041
+  },
+  {
+    "url": "https://fonte.example.invalid/images/kuriakos-cine.jpg",
+    "asset": "dc1231c07a987f9d829f832250dfeacfe283d2f94783fe82e363fa5f32faa73b",
+    "bytes": 39324
+  },
+  {
+    "url": "https://fonte.example.invalid/wikipedia/commons/1/1c/LOGOCHEFTV.jpg?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original",
+    "asset": "ee4027b8d3970c01d6f7f1b6e26d7916f4aa757ff0db180e88b27b8a99425367",
+    "bytes": 41950
+  },
+  {
+    "url": "https://fonte.example.invalid/wikipedia/commons/c/c0/DumDum_logo.svg",
+    "asset": "63e21fe300695c058d5495a64382c8847c866e9407896533feaf30b6746aded7",
+    "bytes": 9363
+  },
+  {
+    "url": "https://fonte.example.invalid/wikipedia/commons/f/f8/AgroMaisLogo.svg?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original",
+    "asset": "467f1b104e96ef494d9e8eed9945352baf6705f8258a63947f2ae4bf83a2177f",
+    "bytes": 12136
+  },
+  {
+    "url": "https://fonte.example.invalid/wikipedia/commons/thumb/9/97/Nicktoons_logo_%282023%29.svg/330px-Nicktoons_logo_%282023%29.svg.png",
+    "asset": "64e42120581781da9fe7e775132d196035f5fb6874f7560e10220c23c689c559",
+    "bytes": 13507
+  },
+  {
+    "url": "https://fonte.example.invalid/images/amcseries.png",
+    "asset": "46b0e1454579bc8918534090cab1f3ca6bc6b1e422416aa788ced0d546719b6a",
+    "bytes": 31030
+  },
+  {
+    "url": "https://fonte.example.invalid/images/cazetv.png",
+    "asset": "2cbd139a76bb72e72f6e6592c9a2c7973d0c26021cff70e7afb9315ae46f60cc",
+    "bytes": 57237
+  },
+  {
+    "url": "https://fonte.example.invalid/images/paramountplus.png",
+    "asset": "d1c6fb4c8bdcc6bdb7ddc86425773875517bb217526215d7928b0d66f8a08db7",
+    "bytes": 60238
+  },
+  {
+    "url": "https://fonte.example.invalid/images/sportynet.png",
+    "asset": "55cc098d412ec00c732a9b449394c95ac5135a63f57991ea50fe68fd80b552bd",
+    "bytes": 54216
+  },
+  {
+    "url": "https://fonte.example.invalid/logos/canais/paramountplus.png",
+    "asset": "5a881cf19b64fce92ec69c6c4bde65c2d0057870d71a774ce016b4b28eb70190",
+    "bytes": 7519
+  },
+  {
+    "url": "https://fonte.example.invalid/wp-content/uploads/2024/09/CNBC-logo.webp",
+    "asset": "fb2bbe31743e4ab93fafdef66dbe4782ee99c478c9543e73cc97fd4d4e6b06fa",
+    "bytes": 212668
+  },
+  {
+    "url": "https://fonte.example.invalid/images/canais/Hallo!%20Classic.png",
+    "asset": "d0d8e970f8c0c3ff391eb16873f18946e61accbc7dce01c6459779c7341df9de",
+    "bytes": 4933
+  },
+  {
+    "url": "https://fonte.example.invalid/images/canais/Hallo!%20Doc.png",
+    "asset": "36a75a3198ff63b68d609ed976ac5bcddfee1382ec682ee574fc7a7eb3fd3331",
+    "bytes": 4284
+  },
+  {
+    "url": "https://fonte.example.invalid/images/canais/Hallo!%20S%C3%A9ries.png",
+    "asset": "f40ac424b547471ec4ce3af9d4a46238a3930ee45b71e7072a18c9e194e0d7c5",
+    "bytes": 5039
+  },
+  {
+    "url": "https://fonte.example.invalid/brazil/jovem-pan-news-br.png",
+    "asset": "d409a963d7d176173de888014ad2274828fc932604c9e27d45d23f45fa7039ae",
+    "bytes": 26782
+  },
+  {
+    "url": "https://fonte.example.invalid/brazil/rede-tv-br.png",
+    "asset": "fd30c3797d55600e6af5cd7bdf21b7be6e0001792e7a80c423f7cc0af1ff59d7",
+    "bytes": 57645
+  },
+  {
+    "url": "https://fonte.example.invalid/brazil/terraviva-br.png",
+    "asset": "81ac81bc1f8390b5b8ee988bd15f57e3fbfd7aea3f8b21436b40bd4fbc44526b",
+    "bytes": 5261
+  },
+  {
+    "url": "https://fonte.example.invalid/logo.png",
+    "error": "Published image unavailable"
+  },
+  {
+    "url": "https://fonte.example.invalid/CTFU2P7tW43punwV3olirWyw_I5tKS1YzMe6JfeBmWw09ipCy_6GW2uE9EjX8T63pgLIsiJdBpA=s900-c-k-c0x00ffffff-no-rj",
+    "asset": "e849c2be5de2c9aa704cf011ffe2a126263834b2a82ef5013f0be12957c0ee6b",
+    "bytes": 23737
+  },
+  {
+    "url": "https://fonte.example.invalid/mzF9dxkU1hpd_zUYk626Cz_GzyzMUjFjhbVauEiKazpyuOtOx8gRhiiLWpsdeVaD2TTFOBE=s900-c-k-c0x00ffffff-no-rj",
+    "asset": "1a2c3f87a814d32745d9208db2a53ed6ee02ce74dc30d1a6a91a3ec6013fc653",
+    "bytes": 41193
+  },
+  {
+    "url": "https://fonte.example.invalid/ytc/AIdro_mNFNHKsUigLPQnS8S2soUnUSTBLCMpm0WD89iDmER7=s900-c-k-c0x00ffffff-no-rj",
+    "asset": "201c2a2c48d79a149f29d927fa208361bbc16e08d3c0cf160a32466260f5a334",
+    "bytes": 69105
+  }
+]

@@ -1,0 +1,6 @@
+Caribbean TV 2.2.0: Google Cast sender via official play-services-cast-framework 22.1.0, default media receiver. Phone header/player Cast widget; SDK discovery/session selector; custom remote activity with playback, seek, volume, queue navigation, source selection, disconnect. Main playback routes to connected receiver; active local playback is paused only after load acceptance. Required special source headers rejected with alternative source/system-mirroring choices. Explicit Android settings mirroring shortcut only; app does not capture or duplicate screen itself. No universal TV compatibility claimed. Sender SDK initialization skipped by TV header/player; local TV behavior remains available. Reconnection foreground service disabled; SDK saved-session handling retained.
+
+Reference: https://fonte.example.invalid/cast/docs/android_sender/integrate
+Supported formats/CORS: https://fonte.example.invalid/cast/docs/media
+
+No physical Cast receiver verification in this environment. Automated checks cover source validation, MIME normalization and preservation of access headers, alongside previous regressions.

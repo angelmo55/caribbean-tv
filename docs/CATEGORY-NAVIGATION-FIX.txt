@@ -1,0 +1,9 @@
+1.0.0 — category navigation regression
+
+- Restore native Material AppTheme by default. Apply CastTheme (AppCompat) only to phone sender screens and CastControlActivity. Google TV no longer inherits phone Cast styling.
+- Explicitly focusable ListView/category adapter rows non-focusable; ListView owns DPAD selection and OK.
+- Stable CategoryAdapter tracks active category without replacing adapter on every activation, retaining remote focus/scroll position.
+- Bind right from navigation rail to categories, right from categories to grid (or search if empty), and left from first grid column to categories. Other columns keep native within-grid left navigation.
+- Initial TV movie/series catalogue focus is on categories. Live TV category wiring shares the same helper.
+
+208 automated checks, including navigation boundary policies and prior regressions. No physical remote test in this environment.

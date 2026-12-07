@@ -1,0 +1,20 @@
+[
+  {
+    "channel": "Discovery Channel",
+    "source": 1,
+    "video": [],
+    "exit": 1
+  },
+  {
+    "channel": "Discovery Channel",
+    "source": 2,
+    "video": [],
+    "exit": 1
+  },
+  {
+    "channel": "Space",
+    "source": 2,
+    "video": [],
+    "exit": 1
+  }
+]

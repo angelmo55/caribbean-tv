@@ -1,0 +1,3 @@
+2.1.3: Rebind saved series/anime/dorama metadata against provider indices before resolving episodes. Prefer stable provider ID, then exact provider name/year. Legacy records without _saimoYear can recover via unique exact provider name. Preserve saved parent ID, episode IDs, progress and duration keys; do not substitute ambiguous remakes. Source chunk refreshed from current index; anime/dorama browse/search return copies so UI mutation cannot corrupt cached identity. Continue shelf resumes saved episode; existing source selector and ExoPlayer progress seek remain.
+
+New logo and TV banner, generated glass LP monogram. Native local intro 1.17 seconds, scale/rotation/fade, no network or sound; disabled by Animations preference and cancelled on pause.

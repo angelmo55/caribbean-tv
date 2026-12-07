@@ -1,0 +1,1 @@
+Identidade Caribbean TV: monograma C, sol e linhas de horizonte em app/src/main/res/drawable/logo.xml. Banner TV em tv_banner.xml. Animacao nativa BrandIntro.java. A edicao Ativador acrescenta chave dourada ao icone. Assets vetoriais editaveis; sem fontes raster ficticias do catalogo.

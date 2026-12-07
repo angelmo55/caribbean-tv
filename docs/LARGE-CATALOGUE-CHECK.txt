@@ -1,0 +1,3 @@
+PASS real catalogue: 1820 anime titles across all letters, 15820852 bytes, 1 streamed disk transfer
+PASS real anime search/detail: 3 matches, selected title has 1269 episodes with provider sources
+PASS real dorama catalogue: 181 titles

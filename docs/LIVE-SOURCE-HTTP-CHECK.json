@@ -1,0 +1,114 @@
+[
+  {
+    "channel": "CNN Brasil",
+    "source": 1,
+    "host": "amg01391-sbtinfast-amg01391c4-lg-br-4597.playouts.now.amagi.tv",
+    "http": "000|",
+    "kind": "empty",
+    "curl_exit": 28
+  },
+  {
+    "channel": "CNN Brasil",
+    "source": 2,
+    "host": "486eeef84e28db8110bdb6de125e5deb.s25-cloudfront-net.lat",
+    "http": "000|",
+    "kind": "empty",
+    "curl_exit": 28
+  },
+  {
+    "channel": "CNN Brasil",
+    "source": 3,
+    "host": "d25usgadhphvwi.cloudfront.net",
+    "http": "000|",
+    "kind": "empty",
+    "curl_exit": 28
+  },
+  {
+    "channel": "CNN Brasil",
+    "source": 4,
+    "host": "tody.s25-cloudfront-net.lat",
+    "http": "000|",
+    "kind": "empty",
+    "curl_exit": 28
+  },
+  {
+    "channel": "CNN Brasil",
+    "source": 5,
+    "host": "d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz",
+    "http": "403|text/html; charset=utf-8",
+    "kind": "HTML",
+    "curl_exit": 0
+  },
+  {
+    "channel": "Discovery Channel",
+    "source": 1,
+    "host": "486eeef84e28db8110bdb6de125e5deb.s25-cloudfront-net.lat",
+    "http": "200|application/vnd.apple.mpegurl",
+    "kind": "HLS",
+    "curl_exit": 0
+  },
+  {
+    "channel": "Discovery Channel",
+    "source": 2,
+    "host": "tody.s25-cloudfront-net.lat",
+    "http": "200|application/vnd.apple.mpegurl",
+    "kind": "HLS",
+    "curl_exit": 0
+  },
+  {
+    "channel": "Discovery Channel",
+    "source": 3,
+    "host": "d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz",
+    "http": "403|text/html; charset=utf-8",
+    "kind": "HTML",
+    "curl_exit": 0
+  },
+  {
+    "channel": "Discovery Kids",
+    "source": 1,
+    "host": "486eeef84e28db8110bdb6de125e5deb.s25-cloudfront-net.lat",
+    "http": "200|application/vnd.apple.mpegurl",
+    "kind": "HLS",
+    "curl_exit": 0
+  },
+  {
+    "channel": "Discovery Kids",
+    "source": 2,
+    "host": "tody.s25-cloudfront-net.lat",
+    "http": "200|application/vnd.apple.mpegurl",
+    "kind": "HLS",
+    "curl_exit": 0
+  },
+  {
+    "channel": "Discovery Kids",
+    "source": 3,
+    "host": "d2-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn10embed.xyz",
+    "http": "403|text/html; charset=utf-8",
+    "kind": "HTML",
+    "curl_exit": 0
+  },
+  {
+    "channel": "Space",
+    "source": 1,
+    "host": "486eeef84e28db8110bdb6de125e5deb.s25-cloudfront-net.lat",
+    "http": "200|application/vnd.apple.mpegurl",
+    "kind": "HLS",
+    "curl_exit": 0
+  },
+  {
+    "channel": "Space",
+    "source": 2,
+    "host": "tody.s25-cloudfront-net.lat",
+    "http": "200|application/vnd.apple.mpegurl",
+    "kind": "HLS",
+    "curl_exit": 0
+  },
+  {
+    "channel": "Space",
+    "source": 3,
+    "host": "d3-ywppjexvlyulasvmgzjdftfjikth0711oq80soveui6lkbi2iza2zf.cdn8embed.xyz",
+    "http": "200|application/vnd.apple.mpegurl",
+    "kind": "HLS",
+    "curl_exit": 0
+  }
+]

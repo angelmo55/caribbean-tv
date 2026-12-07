@@ -1,0 +1,9 @@
+Caribbean TV 2.1.4 — 2026-11-25
+
+Fullscreen TV: OK with controls hidden opens a left-side channel ListView above the existing SurfaceView; no screen rebuild or player restart merely to open/close the drawer. The video keeps full-screen dimensions. Selecting a different available channel changes only the playback session source; fullscreen remains enabled. The opening OK key-up is consumed so it cannot accidentally select a channel. Up/down navigates; Back closes the drawer before any fullscreen/back action.
+
+Current channel, current programme and next programme appear in a compact top-right badge. Data uses the existing EPG repository. Timer hides drawer/badge after 5 seconds without input, independent of playback state. Navigation/touch renews the timer. An initial slow EPG result can briefly show the loaded programme; routine minute refresh does not reopen dismissed UI. Lifecycle stop cancels and dismisses transient UI.
+
+Existing split TV guide remains the initial TV mode. Classic controls are accessible with arrows/touch; Canais opens the new drawer as well.
+
+Validation: 187 automated checks including OSD idle timeout, input renewal, close and reopen behavior; APK signature/package/version verified. Manual Google TV remote test not performed in this environment.

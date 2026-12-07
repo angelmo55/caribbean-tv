@@ -1,0 +1,9 @@
+Caribbean TV 1.0.1 (code 2)
+
+User screenshots show successful activation followed by a TCP connection failure to filmes-saimo.pages.dev. Exact cause on user network not established. Current endpoints respond on build network. Ten provider, EPG and playback-policy modules match original LumaPlay after package/brand normalization; no provider URL or channel guide mapping was removed.
+
+Fixes: retain original network identification, retry transient connection failures once, bounded retry for transient HTTP failures, persist small provider metadata/guide files using the existing atomic catalogue cache, retain real underlying error on home load failure. TLS verification remains strict; HTTP 403 is not bypassed. First-time network failures cannot display a catalogue never downloaded. No invented catalogue, fake EPG or unrelated server has been added.
+
+Actual source data retrieved: 118 highlights; movie # category 415; series A 1468; anime A 173; dorama A 29; 350 TV channel records and 1168 published sources. Details returned real links/episodes. History, Discovery Channel and AMC returned current MeuGuia programmes. These are samples, not all provider categories.
+
+Same package, same APK signature, same activation public key and LicenseStore. Install over 1.0.0 without uninstalling or clearing data. Existing Ativador and codes remain compatible. Bank payment metadata and TMDB asset unchanged.

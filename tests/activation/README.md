@@ -1,0 +1,1 @@
+PortableLicenseTests usa chaves novas de teste e dados ficticios. Compile com as classes de app/src/main/java/com/angel/caribbean/license e org.json em um JDK. Nao exige PIN inicial, chave privada do proprietario nem acesso ao banco.

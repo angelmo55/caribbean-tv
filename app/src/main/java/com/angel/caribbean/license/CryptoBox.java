@@ -1,0 +1,14 @@
+package com.angel.caribbean.license;
+import java.security.*;import javax.crypto.*;import javax.crypto.spec.*;import org.json.*;import java.nio.charset.StandardCharsets;
+/** Encrypted owner vault: PBKDF2-HMAC-SHA256 + AES-256-GCM with authenticated product domain. */
+public final class CryptoBox {
+ private static final byte[] AAD="CaribbeanActivator-v1".getBytes(StandardCharsets.UTF_8);
+ public static byte[] derive(char[] password,byte[] salt,int iterations)throws Exception{
+  if(iterations<100000||iterations>500000)throw new GeneralSecurityException("Parâmetros de segurança inválidos");
+  try{PBEKeySpec spec=new PBEKeySpec(password,salt,iterations,256);try{return SecretKeyFactory.getInstance("PBKDF2WithHmacSHA256").generateSecret(spec).getEncoded();}finally{spec.clearPassword();}}
+  catch(java.security.NoSuchAlgorithmException oldAndroid){byte[] key=new String(password).getBytes(StandardCharsets.UTF_8);Mac mac=Mac.getInstance("HmacSHA256");mac.init(new SecretKeySpec(key,"HmacSHA256"));byte[] block=new byte[salt.length+4];System.arraycopy(salt,0,block,0,salt.length);block[block.length-1]=1;byte[] u=mac.doFinal(block),result=u.clone();for(int i=1;i<iterations;i++){u=mac.doFinal(u);for(int j=0;j<result.length;j++)result[j]^=u[j];}java.util.Arrays.fill(key,(byte)0);return result;}
+ }
+ public static JSONObject seal(byte[] bytes,char[] password)throws Exception{byte[] salt=new byte[16],nonce=new byte[12];SecureRandom random=new SecureRandom();random.nextBytes(salt);random.nextBytes(nonce);byte[] key=derive(password,salt,150000);try{Cipher cipher=Cipher.getInstance("AES/GCM/NoPadding");cipher.init(Cipher.ENCRYPT_MODE,new SecretKeySpec(key,"AES"),new GCMParameterSpec(128,nonce));cipher.updateAAD(AAD);return new JSONObject().put("version",1).put("iterations",150000).put("salt",LicenseCode.encode(salt)).put("nonce",LicenseCode.encode(nonce)).put("ciphertext",LicenseCode.encode(cipher.doFinal(bytes)));}finally{java.util.Arrays.fill(key,(byte)0);}}
+ public static byte[] open(JSONObject object,char[] password)throws Exception{if(object.optInt("version")!=1)throw new GeneralSecurityException("Versão de backup não reconhecida");byte[] salt=LicenseCode.decode(object.getString("salt")),nonce=LicenseCode.decode(object.getString("nonce")),ciphertext=LicenseCode.decode(object.getString("ciphertext"));if(salt.length!=16||nonce.length!=12||ciphertext.length<16||ciphertext.length>2097152)throw new GeneralSecurityException("Backup inválido");byte[] key=derive(password,salt,object.getInt("iterations"));try{Cipher cipher=Cipher.getInstance("AES/GCM/NoPadding");cipher.init(Cipher.DECRYPT_MODE,new SecretKeySpec(key,"AES"),new GCMParameterSpec(128,nonce));cipher.updateAAD(AAD);return cipher.doFinal(ciphertext);}finally{java.util.Arrays.fill(key,(byte)0);}}
+ private CryptoBox(){}
+}
